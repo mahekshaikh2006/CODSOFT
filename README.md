@@ -1,4 +1,4 @@
-# 🤖 AI Internship Projects (Version 3)
+# 🤖 AI Internship Projects 
 
 This repository contains three beginner-friendly Artificial Intelligence projects developed using **Python**, **Flask**, **HTML**, **CSS**, and **JavaScript**. These projects were created as part of my learning journey in Artificial Intelligence and demonstrate the implementation of fundamental AI concepts through interactive web applications.
 
