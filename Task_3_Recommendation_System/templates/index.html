@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Recommendation System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🍔 Food Recommendation</h1>
+
+        <p>
+            Find foods that are similar to your favourite dish.
+        </p>
+
+        <div class="selection">
+
+            <label>Select a Food</label>
+
+            <select id="foodSelect">
+
+                {% for food in foods %}
+
+                <option value="{{ food }}">
+
+                    {{ food }}
+
+                </option>
+
+                {% endfor %}
+
+            </select>
+
+        </div>
+
+        <button onclick="recommendFood()">
+
+            Find Similar Foods
+
+        </button>
+
+        <div class="result">
+
+            <h2>🍽 Recommended Foods</h2>
+
+            <div id="foodList">
+
+                <div class="food-card">
+
+                    Select a food and click the button.
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana, sans-serif;
+}
+
+body{
+
+    background:#fff6ec;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    width:430px;
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+h1{
+
+    text-align:center;
+
+    color:#e67e22;
+
+    margin-bottom:10px;
+
+}
+
+p{
+
+    text-align:center;
+
+    color:#666;
+
+    font-size:14px;
+
+    margin-bottom:20px;
+
+}
+
+.selection{
+
+    margin-bottom:20px;
+
+}
+
+.selection label{
+
+    display:block;
+
+    font-weight:bold;
+
+    margin-bottom:8px;
+
+    color:#444;
+
+}
+
+select{
+
+    width:100%;
+
+    padding:10px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    font-size:15px;
+
+}
+
+select:focus{
+
+    outline:none;
+
+    border-color:#e67e22;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#e67e22;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+button:hover{
+
+    background:#cf711f;
+
+}
+
+.result{
+
+    margin-top:25px;
+
+}
+
+.result h2{
+
+    color:#e67e22;
+
+    margin-bottom:15px;
+
+}
+
+.food-card{
+
+    background:#fff1e6;
+
+    border-left:5px solid #e67e22;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    margin-bottom:12px;
+
+    transition:0.2s;
+
+}
+
+.food-card:hover{
+
+    background:#ffe4cc;
+
+}
